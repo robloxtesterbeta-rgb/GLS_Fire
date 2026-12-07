@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:id="@+id/balance_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Баланс: 0.0 руб."
+            android:textColor="#00FF00"
+            android:textSize="30sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Промокоды:"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:id="@+id/promo_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите код"
+            android:textColor="#FFFFFF"/>
+        <Button
+            android:id="@+id/promo_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Активировать"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Админка (Начислить другу):"
+            android:textColor="#FF0000"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:id="@+id/admin_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Имя друга"
+            android:textColor="#FFFFFF"/>
+        <EditText
+            android:id="@+id/admin_amount_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Сумма (руб)"
+            android:inputType="number"
+            android:textColor="#FFFFFF"/>
+        <Button
+            android:id="@+id/admin_add_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Начислить баланс"/>
+        <Button
+            android:id="@+id/ban_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Забанить Васю"
+            android:backgroundTint="#FF0000"
+            android:layout_marginTop="30dp"/>
+    </LinearLayout>
+</ScrollView>
